@@ -3,8 +3,8 @@
 __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
-extra/d1/Прогнозы.csv
-extra/d1/Факты.json
-extra/d2/facts.json
-extra/d2/проверка.json
-extra/d3/Результаты Д3.json
+LabExtra1_TimeSeries/Прогнозы.csv
+LabExtra1_TimeSeries/Факты.json
+LabExtra2_Streamlit/facts.json
+LabExtra2_Streamlit/проверка.json
+LabExtra3_Clustering/Результаты Д3.json
